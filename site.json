@@ -8,7 +8,7 @@
     "url": "https://github.com/meklouwen/conti-nu-website",
     "branch": "main",
     "live_host": "vercel",
-    "live_url": "https://conti-nu-website.vercel.app/",
+    "live_url": "https://www.conti-nu.nl/",
     "live_domain_target": "conti-nu.nl"
   },
   "src_dir": "app/websites/conti_nu",
